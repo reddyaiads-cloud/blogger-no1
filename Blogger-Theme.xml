@@ -1,35 +1,34 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE html>
-<html b:version='2' expr:dir='data:blog.languageDirection'
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0'
+  expr:dir='data:blog.languageDirection'
   xmlns='http://www.w3.org/1999/xhtml'
   xmlns:b='http://www.google.com/2005/gml/b'
   xmlns:data='http://www.google.com/2005/gml/data'
   xmlns:expr='http://www.google.com/2005/gml/expr'>
   <head>
-    <meta charset='UTF-8'/>
-    <meta name='viewport' content='width=device-width, initial-scale=1, viewport-fit=cover'/>
+    <meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
     <title>The PROUD — Midnight Purple</title>
     <b:include data='blog' name='all-head-content'/>
     <b:skin><![CDATA[
       html, body { margin: 0; padding: 0; background: #100516; overflow: hidden; }
       body { min-height: 100vh; }
-      #proud-site { position: fixed; inset: 0; width: 100vw; height: 100vh; background: #100516; }
-      #proud-site iframe { display: block; width: 100%; height: 100%; border: 0; }
-      #blogger-theme-section { display: none !important; }
+      #proud-frame { position: fixed; inset: 0; width: 100%; height: 100%; background: #100516; }
+      #proud-frame iframe { display: block; width: 100%; height: 100%; border: 0; }
     ]]></b:skin>
   </head>
   <body>
-    <div id='proud-site'>
-      <iframe
-        src='https://reddyaiads-cloud.github.io/perfume/'
-        title='The PROUD Midnight Purple fragrance website'
-        loading='eager'
-        allow='fullscreen'
-        referrerpolicy='strict-origin-when-cross-origin'>
-      </iframe>
-    </div>
-    <b:section id='blogger-theme-section' class='main' maxwidgets='1' showaddelement='no'>
-      <b:widget id='HTML1' type='HTML' title='The PROUD Website' locked='true' version='2' visible='false'/>
+    <b:section class='main' id='main' maxwidgets='1' showaddelement='no'>
+      <b:widget id='HTML1' locked='true' title='The PROUD Website' type='HTML' version='2'>
+        <b:widget-settings>
+          <b:widget-setting name='content'><![CDATA[
+            <div id="proud-frame">
+              <iframe src="https://reddyaiads-cloud.github.io/perfume/" title="The PROUD Midnight Purple fragrance website" allow="fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          ]]></b:widget-setting>
+        </b:widget-settings>
+        <b:includable id='main'><data:content/></b:includable>
+      </b:widget>
     </b:section>
   </body>
 </html>
